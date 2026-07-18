@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Color Moon Gallery</title>
+    <meta name="description" content="Browse the Color Moon gallery of dining and stay experiences." />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Color Moon home">
+        <img class="brand-logo" src="./images/color-moon-logo.jpeg" alt="Color Moon logo" />
+        <span class="brand-name">Color Moon</span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./restaurant.html">Restaurant</a>
+        <a href="./rooms.html">Rooms</a>
+        <a class="active" href="./gallery.html">Gallery</a>
+        <a href="./reviews.html">Reviews</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./login.html">Login</a>
+        <a class="nav-cta" href="./contact.html">Book Now</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-inner reveal">
+          <p class="eyebrow">Gallery</p>
+          <h1>See the spaces, flavors, and moments that define Color Moon.</h1>
+          <p class="hero-copy">A glimpse into the luxury atmosphere, dining settings, and serene rooms that shape every experience.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="gallery-grid">
+          <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=80">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Elegant restaurant dining area" />
+          </button>
+          <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1400&q=80">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80" alt="Luxury room interior" />
+          </button>
+          <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1400&q=80">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Rooftop dining view" />
+          </button>
+          <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=80">
+            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80" alt="Event setup and decor" />
+          </button>
+          <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1400&q=80">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80" alt="Luxury hotel lounge" />
+          </button>
+          <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1400&q=80">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80" alt="Signature plated dish" />
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <a class="brand" href="./index.html" aria-label="Color Moon home">
+          <img class="brand-logo" src="./images/color-moon-logo.jpeg" alt="Color Moon logo" />
+          <span class="brand-name">Color Moon</span>
+        </a>
+        <p>Luxury dining and refined hotel stays in the heart of the city.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h3>Quick links</h3>
+          <a href="./about.html">About</a>
+          <a href="./restaurant.html">Restaurant</a>
+          <a href="./rooms.html">Rooms</a>
+          <a href="./gallery.html">Gallery</a>
+        </div>
+        <div>
+          <h3>Services</h3>
+          <a href="./restaurant.html">Fine dining</a>
+          <a href="./rooms.html">Luxury rooms</a>
+          <a href="./contact.html">Reservations</a>
+          <a href="./contact.html">Contact</a>
+        </div>
+        <div>
+          <h3>Follow</h3>
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">X</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close preview">Ã—</button>
+      <img id="lightbox-image" src="" alt="Expanded gallery preview" />
+    </div>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
+
